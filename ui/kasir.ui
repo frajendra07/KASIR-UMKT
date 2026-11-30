@@ -33,19 +33,19 @@
        <string notr="true">background-color: #086288</string>
       </property>
       <property name="frameShape">
-       <enum>QFrame::Shape::NoFrame</enum>
+       <enum>QFrame::NoFrame</enum>
       </property>
       <property name="frameShadow">
-       <enum>QFrame::Shadow::Plain</enum>
+       <enum>QFrame::Plain</enum>
       </property>
       <layout class="QHBoxLayout" name="horizontalLayout_2">
        <item>
         <spacer name="horizontalSpacer_2">
          <property name="orientation">
-          <enum>Qt::Orientation::Horizontal</enum>
+          <enum>Qt::Horizontal</enum>
          </property>
          <property name="sizeType">
-          <enum>QSizePolicy::Policy::Fixed</enum>
+          <enum>QSizePolicy::Fixed</enum>
          </property>
          <property name="sizeHint" stdset="0">
           <size>
@@ -64,6 +64,9 @@
            <underline>true</underline>
           </font>
          </property>
+         <property name="styleSheet">
+          <string notr="true">color: white;</string>
+         </property>
          <property name="text">
           <string>KASIR</string>
          </property>
@@ -72,7 +75,7 @@
        <item>
         <spacer name="horizontalSpacer">
          <property name="orientation">
-          <enum>Qt::Orientation::Horizontal</enum>
+          <enum>Qt::Horizontal</enum>
          </property>
          <property name="sizeHint" stdset="0">
           <size>
@@ -93,13 +96,16 @@
           </font>
          </property>
          <property name="layoutDirection">
-          <enum>Qt::LayoutDirection::LeftToRight</enum>
+          <enum>Qt::LeftToRight</enum>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel{color: white;}</string>
          </property>
          <property name="text">
           <string>Halo, Admin!</string>
          </property>
          <property name="alignment">
-          <set>Qt::AlignmentFlag::AlignRight|Qt::AlignmentFlag::AlignTrailing|Qt::AlignmentFlag::AlignVCenter</set>
+          <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
          </property>
         </widget>
        </item>
@@ -170,10 +176,10 @@ QPushButton:hover {
 }</string>
       </property>
       <property name="frameShape">
-       <enum>QFrame::Shape::StyledPanel</enum>
+       <enum>QFrame::StyledPanel</enum>
       </property>
       <property name="frameShadow">
-       <enum>QFrame::Shadow::Raised</enum>
+       <enum>QFrame::Raised</enum>
       </property>
       <layout class="QGridLayout" name="gridLayout_7">
        <item row="0" column="0">
@@ -191,10 +197,10 @@ QPushButton:hover {
 }</string>
          </property>
          <property name="frameShape">
-          <enum>QFrame::Shape::StyledPanel</enum>
+          <enum>QFrame::StyledPanel</enum>
          </property>
          <property name="frameShadow">
-          <enum>QFrame::Shadow::Raised</enum>
+          <enum>QFrame::Raised</enum>
          </property>
          <layout class="QGridLayout" name="gridLayout_8">
           <property name="horizontalSpacing">
@@ -203,10 +209,10 @@ QPushButton:hover {
           <item row="2" column="1">
            <spacer name="verticalSpacer_11">
             <property name="orientation">
-             <enum>Qt::Orientation::Vertical</enum>
+             <enum>Qt::Vertical</enum>
             </property>
             <property name="sizeType">
-             <enum>QSizePolicy::Policy::Fixed</enum>
+             <enum>QSizePolicy::Fixed</enum>
             </property>
             <property name="sizeHint" stdset="0">
              <size>
@@ -219,10 +225,10 @@ QPushButton:hover {
           <item row="3" column="2">
            <spacer name="horizontalSpacer_11">
             <property name="orientation">
-             <enum>Qt::Orientation::Horizontal</enum>
+             <enum>Qt::Horizontal</enum>
             </property>
             <property name="sizeType">
-             <enum>QSizePolicy::Policy::Fixed</enum>
+             <enum>QSizePolicy::Fixed</enum>
             </property>
             <property name="sizeHint" stdset="0">
              <size>
@@ -235,10 +241,10 @@ QPushButton:hover {
           <item row="0" column="1">
            <spacer name="verticalSpacer_10">
             <property name="orientation">
-             <enum>Qt::Orientation::Vertical</enum>
+             <enum>Qt::Vertical</enum>
             </property>
             <property name="sizeType">
-             <enum>QSizePolicy::Policy::Fixed</enum>
+             <enum>QSizePolicy::Fixed</enum>
             </property>
             <property name="sizeHint" stdset="0">
              <size>
@@ -253,7 +259,7 @@ QPushButton:hover {
             <item>
              <spacer name="horizontalSpacer_7">
               <property name="orientation">
-               <enum>Qt::Orientation::Horizontal</enum>
+               <enum>Qt::Horizontal</enum>
               </property>
               <property name="sizeHint" stdset="0">
                <size>
@@ -294,10 +300,10 @@ border-radius : 5px;
             <item>
              <spacer name="horizontalSpacer_8">
               <property name="orientation">
-               <enum>Qt::Orientation::Horizontal</enum>
+               <enum>Qt::Horizontal</enum>
               </property>
               <property name="sizeType">
-               <enum>QSizePolicy::Policy::Fixed</enum>
+               <enum>QSizePolicy::Fixed</enum>
               </property>
               <property name="sizeHint" stdset="0">
                <size>
@@ -334,7 +340,7 @@ QPushButton:hover {
 QPushButton {
     text-align: center;
 	background-color:  #086288;
-padding: 5px;
+	color: white;
 }</string>
               </property>
               <property name="text">
@@ -364,10 +370,10 @@ padding: 5px;
             <item>
              <spacer name="horizontalSpacer_9">
               <property name="orientation">
-               <enum>Qt::Orientation::Horizontal</enum>
+               <enum>Qt::Horizontal</enum>
               </property>
               <property name="sizeType">
-               <enum>QSizePolicy::Policy::Fixed</enum>
+               <enum>QSizePolicy::Fixed</enum>
               </property>
               <property name="sizeHint" stdset="0">
                <size>
@@ -458,10 +464,10 @@ background-color : white;}</string>
           <item row="3" column="0">
            <spacer name="horizontalSpacer_10">
             <property name="orientation">
-             <enum>Qt::Orientation::Horizontal</enum>
+             <enum>Qt::Horizontal</enum>
             </property>
             <property name="sizeType">
-             <enum>QSizePolicy::Policy::Fixed</enum>
+             <enum>QSizePolicy::Fixed</enum>
             </property>
             <property name="sizeHint" stdset="0">
              <size>
@@ -474,10 +480,10 @@ background-color : white;}</string>
           <item row="4" column="1">
            <spacer name="verticalSpacer_12">
             <property name="orientation">
-             <enum>Qt::Orientation::Vertical</enum>
+             <enum>Qt::Vertical</enum>
             </property>
             <property name="sizeType">
-             <enum>QSizePolicy::Policy::Fixed</enum>
+             <enum>QSizePolicy::Fixed</enum>
             </property>
             <property name="sizeHint" stdset="0">
              <size>
@@ -510,16 +516,16 @@ background-color : white;}</string>
 }</string>
          </property>
          <property name="frameShape">
-          <enum>QFrame::Shape::StyledPanel</enum>
+          <enum>QFrame::StyledPanel</enum>
          </property>
          <property name="frameShadow">
-          <enum>QFrame::Shadow::Raised</enum>
+          <enum>QFrame::Raised</enum>
          </property>
          <layout class="QVBoxLayout" name="verticalLayout_6">
           <item>
            <layout class="QHBoxLayout" name="id_layout" stretch="0,0">
             <property name="sizeConstraint">
-             <enum>QLayout::SizeConstraint::SetFixedSize</enum>
+             <enum>QLayout::SetFixedSize</enum>
             </property>
             <item>
              <widget class="QLabel" name="id_label">
@@ -584,10 +590,10 @@ background-color : white;}</string>
 }</string>
             </property>
             <property name="frameShape">
-             <enum>QFrame::Shape::StyledPanel</enum>
+             <enum>QFrame::StyledPanel</enum>
             </property>
             <property name="frameShadow">
-             <enum>QFrame::Shadow::Raised</enum>
+             <enum>QFrame::Raised</enum>
             </property>
             <layout class="QGridLayout" name="gridLayout_10">
              <item row="5" column="1">
@@ -612,7 +618,7 @@ background-color : white;}</string>
                </property>
               </widget>
              </item>
-             <item row="0" column="0" colspan="2" alignment="Qt::AlignmentFlag::AlignHCenter">
+             <item row="0" column="0" colspan="2" alignment="Qt::AlignHCenter">
               <widget class="QLabel" name="detail_label">
                <property name="font">
                 <font>
@@ -675,10 +681,10 @@ background-color : white;}</string>
 }</string>
                </property>
                <property name="frameShape">
-                <enum>QFrame::Shape::StyledPanel</enum>
+                <enum>QFrame::StyledPanel</enum>
                </property>
                <property name="frameShadow">
-                <enum>QFrame::Shadow::Raised</enum>
+                <enum>QFrame::Raised</enum>
                </property>
                <layout class="QGridLayout" name="gridLayout_11">
                 <item row="0" column="0">
@@ -770,13 +776,13 @@ background-color : white;}</string>
 }</string>
             </property>
             <property name="frameShape">
-             <enum>QFrame::Shape::StyledPanel</enum>
+             <enum>QFrame::StyledPanel</enum>
             </property>
             <property name="frameShadow">
-             <enum>QFrame::Shadow::Raised</enum>
+             <enum>QFrame::Raised</enum>
             </property>
             <layout class="QGridLayout" name="gridLayout_12">
-             <item row="0" column="0" rowspan="2" colspan="5" alignment="Qt::AlignmentFlag::AlignHCenter">
+             <item row="0" column="0" rowspan="2" colspan="5" alignment="Qt::AlignHCenter">
               <widget class="QLabel" name="payment_label">
                <property name="font">
                 <font>
@@ -815,6 +821,7 @@ QPushButton:hover {
 QPushButton {
     text-align: center;
 	background-color:  #086288;
+	color: white;
 }</string>
                </property>
                <property name="text">
@@ -843,6 +850,7 @@ QPushButton:hover {
 QPushButton {
     text-align: center;
 	background-color:  #086288;
+	color: white;
 }</string>
                </property>
                <property name="text">
@@ -871,6 +879,7 @@ QPushButton:hover {
 QPushButton {
     text-align: center;
 	background-color:  #086288;
+	color: white;
 }</string>
                </property>
                <property name="text">
@@ -892,10 +901,10 @@ background: transparent; border: none;</string>
                  <item>
                   <widget class="QFrame" name="tunai_frame">
                    <property name="frameShape">
-                    <enum>QFrame::Shape::StyledPanel</enum>
+                    <enum>QFrame::StyledPanel</enum>
                    </property>
                    <property name="frameShadow">
-                    <enum>QFrame::Shadow::Raised</enum>
+                    <enum>QFrame::Raised</enum>
                    </property>
                    <layout class="QVBoxLayout" name="verticalLayout_11">
                     <item>
@@ -906,6 +915,11 @@ background: transparent; border: none;</string>
                         <pointsize>11</pointsize>
                         <bold>true</bold>
                        </font>
+                      </property>
+                      <property name="styleSheet">
+                       <string notr="true">QLabel {
+    color: #042b62; }
+</string>
                       </property>
                       <property name="text">
                        <string>Nominal :</string>
@@ -943,6 +957,11 @@ background: transparent; border: none;</string>
                         <pointsize>11</pointsize>
                         <bold>true</bold>
                        </font>
+                      </property>
+                      <property name="styleSheet">
+                       <string notr="true">QLabel {
+    color: #042b62; }
+</string>
                       </property>
                       <property name="text">
                        <string>Kembalian :</string>
@@ -982,10 +1001,10 @@ background: transparent; border: none;</string>
                  <item>
                   <widget class="QFrame" name="qris_frame">
                    <property name="frameShape">
-                    <enum>QFrame::Shape::StyledPanel</enum>
+                    <enum>QFrame::StyledPanel</enum>
                    </property>
                    <property name="frameShadow">
-                    <enum>QFrame::Shadow::Raised</enum>
+                    <enum>QFrame::Raised</enum>
                    </property>
                    <layout class="QVBoxLayout" name="verticalLayout_9">
                     <item>
@@ -1124,10 +1143,10 @@ QComboBox::drop-down {
                  <item>
                   <widget class="QFrame" name="debit_frame">
                    <property name="frameShape">
-                    <enum>QFrame::Shape::StyledPanel</enum>
+                    <enum>QFrame::StyledPanel</enum>
                    </property>
                    <property name="frameShadow">
-                    <enum>QFrame::Shadow::Raised</enum>
+                    <enum>QFrame::Raised</enum>
                    </property>
                    <layout class="QVBoxLayout" name="verticalLayout_12">
                     <item>
@@ -1267,13 +1286,13 @@ QComboBox::drop-down {
 }</string>
             </property>
             <property name="frameShape">
-             <enum>QFrame::Shape::StyledPanel</enum>
+             <enum>QFrame::StyledPanel</enum>
             </property>
             <property name="frameShadow">
-             <enum>QFrame::Shadow::Raised</enum>
+             <enum>QFrame::Raised</enum>
             </property>
             <layout class="QVBoxLayout" name="verticalLayout_8">
-             <item alignment="Qt::AlignmentFlag::AlignHCenter">
+             <item alignment="Qt::AlignHCenter">
               <widget class="QLabel" name="transaction_action_label">
                <property name="sizePolicy">
                 <sizepolicy hsizetype="Preferred" vsizetype="Fixed">
@@ -1287,6 +1306,11 @@ QComboBox::drop-down {
                  <pointsize>11</pointsize>
                  <bold>true</bold>
                 </font>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QLabel {
+    color: #042b62; }
+</string>
                </property>
                <property name="text">
                 <string>Aksi Transaksi</string>
@@ -1368,6 +1392,7 @@ QPushButton:hover {
 QPushButton {
     text-align: center;
 	background-color:  #086288;
+	color: white;
 }</string>
                </property>
                <property name="text">
@@ -1383,8 +1408,11 @@ QPushButton {
                  <height>32</height>
                 </size>
                </property>
-               <property name="flat">
+               <property name="default">
                 <bool>true</bool>
+               </property>
+               <property name="flat">
+                <bool>false</bool>
                </property>
               </widget>
              </item>

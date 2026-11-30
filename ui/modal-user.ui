@@ -23,10 +23,10 @@
 }</string>
      </property>
      <property name="frameShape">
-      <enum>QFrame::Shape::StyledPanel</enum>
+      <enum>QFrame::StyledPanel</enum>
      </property>
      <property name="frameShadow">
-      <enum>QFrame::Shadow::Raised</enum>
+      <enum>QFrame::Raised</enum>
      </property>
      <layout class="QGridLayout" name="gridLayout">
       <item row="0" column="0">
@@ -36,6 +36,11 @@
           <pointsize>14</pointsize>
           <bold>true</bold>
          </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QLabel{
+color: white;
+}</string>
         </property>
         <property name="text">
          <string>ID User</string>
@@ -50,6 +55,11 @@
           <bold>true</bold>
          </font>
         </property>
+        <property name="styleSheet">
+         <string notr="true">QLabel{
+color: white;
+}</string>
+        </property>
         <property name="text">
          <string>Nama Lengkap</string>
         </property>
@@ -62,6 +72,11 @@
           <pointsize>14</pointsize>
           <bold>true</bold>
          </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QLabel{
+color: white;
+}</string>
         </property>
         <property name="text">
          <string>Username</string>
@@ -76,6 +91,11 @@
           <bold>true</bold>
          </font>
         </property>
+        <property name="styleSheet">
+         <string notr="true">QLabel{
+color: white;
+}</string>
+        </property>
         <property name="text">
          <string>Password</string>
         </property>
@@ -89,6 +109,11 @@
           <bold>true</bold>
          </font>
         </property>
+        <property name="styleSheet">
+         <string notr="true">QLabel{
+color: white;
+}</string>
+        </property>
         <property name="text">
          <string>Role</string>
         </property>
@@ -101,6 +126,11 @@
           <pointsize>14</pointsize>
           <bold>true</bold>
          </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QLabel{
+color: white;
+}</string>
         </property>
         <property name="text">
          <string>Status</string>
@@ -163,6 +193,7 @@ QPushButton {
     text-align: center;
 	background-color:  #BC0202;
 padding: 5px;
+color: white;
 }</string>
         </property>
         <property name="text">
@@ -198,6 +229,7 @@ QPushButton {
     text-align: center;
 	background-color:  #76C457;
 padding: 5px;
+color: white;
 }</string>
         </property>
         <property name="text">

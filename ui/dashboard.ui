@@ -7,7 +7,7 @@
     <x>0</x>
     <y>0</y>
     <width>1411</width>
-    <height>1026</height>
+    <height>1055</height>
    </rect>
   </property>
   <property name="minimumSize">
@@ -145,12 +145,14 @@
          <property name="styleSheet">
           <string notr="true">/* Efek saat tombol disorot mouse (Hover) */
 QPushButton:hover {
+	color: white;
     background-color: #334155; /* Berubah jadi biru sedikit lebih terang saat disorot */
     border-left: 4px solid #3B82F6; /* Muncul garis biru neon di pinggir kiri */
 }
 QPushButton {
     text-align: left;
     padding-left: 15px;
+	color: white;
 }</string>
          </property>
          <property name="text">
@@ -191,12 +193,14 @@ QPushButton {
          <property name="styleSheet">
           <string notr="true">/* Efek saat tombol disorot mouse (Hover) */
 QPushButton:hover {
+	color: white;
     background-color: #334155; /* Berubah jadi biru sedikit lebih terang saat disorot */
     border-left: 4px solid #3B82F6; /* Muncul garis biru neon di pinggir kiri */
 }
 QPushButton {
     text-align: left;
     padding-left: 15px;
+	color: white;
 }</string>
          </property>
          <property name="text">
@@ -237,12 +241,14 @@ QPushButton {
          <property name="styleSheet">
           <string notr="true">/* Efek saat tombol disorot mouse (Hover) */
 QPushButton:hover {
+	color: white;
     background-color: #334155; /* Berubah jadi biru sedikit lebih terang saat disorot */
     border-left: 4px solid #3B82F6; /* Muncul garis biru neon di pinggir kiri */
 }
 QPushButton {
     text-align: left;
     padding-left: 15px;
+	color: white;
 }</string>
          </property>
          <property name="text">
@@ -283,12 +289,14 @@ QPushButton {
          <property name="styleSheet">
           <string notr="true">/* Efek saat tombol disorot mouse (Hover) */
 QPushButton:hover {
+	color: white;
     background-color: #334155; /* Berubah jadi biru sedikit lebih terang saat disorot */
     border-left: 4px solid #3B82F6; /* Muncul garis biru neon di pinggir kiri */
 }
 QPushButton {
     text-align: left;
     padding-left: 15px;
+	color: white;
 }</string>
          </property>
          <property name="text">
@@ -329,12 +337,14 @@ QPushButton {
          <property name="styleSheet">
           <string notr="true">/* Efek saat tombol disorot mouse (Hover) */
 QPushButton:hover {
+	color: white;
     background-color: #334155; /* Berubah jadi biru sedikit lebih terang saat disorot */
     border-left: 4px solid #3B82F6; /* Muncul garis biru neon di pinggir kiri */
 }
 QPushButton {
     text-align: left;
     padding-left: 15px;
+	color: white;
 }</string>
          </property>
          <property name="text">
@@ -375,12 +385,14 @@ QPushButton {
          <property name="styleSheet">
           <string notr="true">/* Efek saat tombol disorot mouse (Hover) */
 QPushButton:hover {
+	color: white;
     background-color: #334155; /* Berubah jadi biru sedikit lebih terang saat disorot */
     border-left: 4px solid #3B82F6; /* Muncul garis biru neon di pinggir kiri */
 }
 QPushButton {
     text-align: left;
     padding-left: 15px;
+	color: white;
 }</string>
          </property>
          <property name="text">
@@ -421,12 +433,14 @@ QPushButton {
          <property name="styleSheet">
           <string notr="true">/* Efek saat tombol disorot mouse (Hover) */
 QPushButton:hover {
+	color: white;
     background-color: #334155; /* Berubah jadi biru sedikit lebih terang saat disorot */
     border-left: 4px solid #3B82F6; /* Muncul garis biru neon di pinggir kiri */
 }
 QPushButton {
     text-align: left;
     padding-left: 15px;
+	color: white;
 }</string>
          </property>
          <property name="text">
@@ -514,6 +528,9 @@ QPushButton {
              <underline>true</underline>
             </font>
            </property>
+           <property name="styleSheet">
+            <string notr="true">color: white;</string>
+           </property>
            <property name="text">
             <string>DASHBOARD</string>
            </property>
@@ -544,6 +561,11 @@ QPushButton {
            </property>
            <property name="layoutDirection">
             <enum>Qt::LayoutDirection::LeftToRight</enum>
+           </property>
+           <property name="styleSheet">
+            <string notr="true">QLabel {
+    color: white; }
+</string>
            </property>
            <property name="text">
             <string>Halo, Admin!</string>
@@ -589,7 +611,7 @@ QPushButton {
 </string>
         </property>
         <property name="currentIndex">
-         <number>2</number>
+         <number>1</number>
         </property>
         <widget class="QWidget" name="page_dashboard">
          <property name="enabled">
@@ -667,7 +689,7 @@ QPushButton:hover {
 }
 QPushButton {
     text-align: center;
-	background-color:  #086288;
+	color: white;background-color:  #086288;
 }</string>
                   </property>
                   <property name="text">
@@ -809,7 +831,9 @@ background-color : white;}</string>
                    <enum>Qt::LayoutDirection::LeftToRight</enum>
                   </property>
                   <property name="styleSheet">
-                   <string notr="true"/>
+                   <string notr="true">QLabel {
+    color: #042b62; }
+</string>
                   </property>
                   <property name="text">
                    <string>Transaksi Terakhir</string>
@@ -888,6 +912,70 @@ background-color : white;}</string>
                   </property>
                  </spacer>
                 </item>
+                <item row="3" column="3">
+                 <spacer name="horizontalSpacer_3">
+                  <property name="orientation">
+                   <enum>Qt::Orientation::Horizontal</enum>
+                  </property>
+                  <property name="sizeType">
+                   <enum>QSizePolicy::Policy::Fixed</enum>
+                  </property>
+                  <property name="sizeHint" stdset="0">
+                   <size>
+                    <width>10</width>
+                    <height>20</height>
+                   </size>
+                  </property>
+                 </spacer>
+                </item>
+                <item row="4" column="1">
+                 <spacer name="verticalSpacer_4">
+                  <property name="orientation">
+                   <enum>Qt::Orientation::Vertical</enum>
+                  </property>
+                  <property name="sizeType">
+                   <enum>QSizePolicy::Policy::Fixed</enum>
+                  </property>
+                  <property name="sizeHint" stdset="0">
+                   <size>
+                    <width>20</width>
+                    <height>10</height>
+                   </size>
+                  </property>
+                 </spacer>
+                </item>
+                <item row="3" column="0">
+                 <spacer name="horizontalSpacer_4">
+                  <property name="orientation">
+                   <enum>Qt::Orientation::Horizontal</enum>
+                  </property>
+                  <property name="sizeType">
+                   <enum>QSizePolicy::Policy::Fixed</enum>
+                  </property>
+                  <property name="sizeHint" stdset="0">
+                   <size>
+                    <width>10</width>
+                    <height>20</height>
+                   </size>
+                  </property>
+                 </spacer>
+                </item>
+                <item row="0" column="1">
+                 <spacer name="verticalSpacer_5">
+                  <property name="orientation">
+                   <enum>Qt::Orientation::Vertical</enum>
+                  </property>
+                  <property name="sizeType">
+                   <enum>QSizePolicy::Policy::Fixed</enum>
+                  </property>
+                  <property name="sizeHint" stdset="0">
+                   <size>
+                    <width>20</width>
+                    <height>5</height>
+                   </size>
+                  </property>
+                 </spacer>
+                </item>
                 <item row="1" column="1" colspan="2" alignment="Qt::AlignmentFlag::AlignHCenter">
                  <widget class="QLabel" name="sale_trend_label">
                   <property name="sizePolicy">
@@ -912,44 +1000,14 @@ background-color : white;}</string>
                    <enum>Qt::LayoutDirection::LeftToRight</enum>
                   </property>
                   <property name="styleSheet">
-                   <string notr="true"/>
+                   <string notr="true">QLabel {
+    color: #042b62; }
+</string>
                   </property>
                   <property name="text">
                    <string>Tren Penjualan minggu ini</string>
                   </property>
                  </widget>
-                </item>
-                <item row="0" column="1">
-                 <spacer name="verticalSpacer_5">
-                  <property name="orientation">
-                   <enum>Qt::Orientation::Vertical</enum>
-                  </property>
-                  <property name="sizeType">
-                   <enum>QSizePolicy::Policy::Fixed</enum>
-                  </property>
-                  <property name="sizeHint" stdset="0">
-                   <size>
-                    <width>20</width>
-                    <height>5</height>
-                   </size>
-                  </property>
-                 </spacer>
-                </item>
-                <item row="4" column="1">
-                 <spacer name="verticalSpacer_4">
-                  <property name="orientation">
-                   <enum>Qt::Orientation::Vertical</enum>
-                  </property>
-                  <property name="sizeType">
-                   <enum>QSizePolicy::Policy::Fixed</enum>
-                  </property>
-                  <property name="sizeHint" stdset="0">
-                   <size>
-                    <width>20</width>
-                    <height>10</height>
-                   </size>
-                  </property>
-                 </spacer>
                 </item>
                 <item row="3" column="1" colspan="2">
                  <widget class="QWidget" name="sale_trend_graph" native="true">
@@ -964,38 +1022,6 @@ background-color : white;}</string>
 background-color: white; border-radius: 5px;}</string>
                   </property>
                  </widget>
-                </item>
-                <item row="3" column="3">
-                 <spacer name="horizontalSpacer_3">
-                  <property name="orientation">
-                   <enum>Qt::Orientation::Horizontal</enum>
-                  </property>
-                  <property name="sizeType">
-                   <enum>QSizePolicy::Policy::Fixed</enum>
-                  </property>
-                  <property name="sizeHint" stdset="0">
-                   <size>
-                    <width>10</width>
-                    <height>20</height>
-                   </size>
-                  </property>
-                 </spacer>
-                </item>
-                <item row="3" column="0">
-                 <spacer name="horizontalSpacer_4">
-                  <property name="orientation">
-                   <enum>Qt::Orientation::Horizontal</enum>
-                  </property>
-                  <property name="sizeType">
-                   <enum>QSizePolicy::Policy::Fixed</enum>
-                  </property>
-                  <property name="sizeHint" stdset="0">
-                   <size>
-                    <width>10</width>
-                    <height>20</height>
-                   </size>
-                  </property>
-                 </spacer>
                 </item>
                </layout>
               </widget>
@@ -1030,7 +1056,9 @@ background-color: white; border-radius: 5px;}</string>
                    </font>
                   </property>
                   <property name="styleSheet">
-                   <string notr="true"/>
+                   <string notr="true">QLabel {
+    color: #042b62; }
+</string>
                   </property>
                   <property name="text">
                    <string>Stok Krisis</string>
@@ -1079,7 +1107,7 @@ QPushButton:hover {
 }
 QPushButton {
     text-align: center;
-	background-color:  #086288;
+	color: white;background-color:  #086288;
 }</string>
                   </property>
                   <property name="text">
@@ -1126,10 +1154,12 @@ QPushButton {
                    </font>
                   </property>
                   <property name="styleSheet">
-                   <string notr="true"/>
+                   <string notr="true">QLabel {
+    color: #042b62; }
+</string>
                   </property>
                   <property name="text">
-                   <string>Total Penjualan Hari Ini</string>
+                   <string>Total Penjualan Minggu Ini</string>
                   </property>
                  </widget>
                 </item>
@@ -1168,7 +1198,9 @@ background-color: white; border-radius: 5px;}</string>
                    </font>
                   </property>
                   <property name="styleSheet">
-                   <string notr="true"/>
+                   <string notr="true">QLabel {
+    color: #042b62; }
+</string>
                   </property>
                   <property name="text">
                    <string>IDR 00.000.000</string>
@@ -1214,7 +1246,9 @@ background-color: white; border-radius: 5px;}</string>
                    </font>
                   </property>
                   <property name="styleSheet">
-                   <string notr="true"/>
+                   <string notr="true">QLabel {
+    color: #042b62; }
+</string>
                   </property>
                   <property name="text">
                    <string>Total Transaksi Hari Ini</string>
@@ -1264,7 +1298,9 @@ background-color: white; border-radius: 5px;}</string>
                    </font>
                   </property>
                   <property name="styleSheet">
-                   <string notr="true"/>
+                   <string notr="true">QLabel {
+    color: #042b62; }
+</string>
                   </property>
                   <property name="text">
                    <string>000 Transaksi</string>
@@ -1304,7 +1340,9 @@ background-color: white; border-radius: 5px;}</string>
                    </font>
                   </property>
                   <property name="styleSheet">
-                   <string notr="true"/>
+                   <string notr="true">QLabel {
+    color: #042b62; }
+</string>
                   </property>
                   <property name="text">
                    <string>Barang Terlaris</string>
@@ -1529,7 +1567,7 @@ QPushButton:hover {
 QPushButton {
     text-align: center;
 	background-color:  #086288;
-padding: 5px;
+	color: white;
 }</string>
                        </property>
                        <property name="text">
@@ -2010,6 +2048,7 @@ QPushButton:hover {
 QPushButton {
     text-align: center;
 	background-color:  #086288;
+	color: white;
 }</string>
                         </property>
                         <property name="text">
@@ -2038,6 +2077,7 @@ QPushButton:hover {
 QPushButton {
     text-align: center;
 	background-color:  #086288;
+	color: white;
 }</string>
                         </property>
                         <property name="text">
@@ -2066,6 +2106,7 @@ QPushButton:hover {
 QPushButton {
     text-align: center;
 	background-color:  #086288;
+	color: white;
 }</string>
                         </property>
                         <property name="text">
@@ -2080,7 +2121,7 @@ QPushButton {
 background: transparent; border: none;</string>
                         </property>
                         <property name="currentIndex">
-                         <number>0</number>
+                         <number>2</number>
                         </property>
                         <widget class="QWidget" name="tunai_page">
                          <layout class="QVBoxLayout" name="verticalLayout_7">
@@ -2101,6 +2142,11 @@ background: transparent; border: none;</string>
                                  <pointsize>11</pointsize>
                                  <bold>true</bold>
                                 </font>
+                               </property>
+                               <property name="styleSheet">
+                                <string notr="true">QLabel {
+    color: #042b62; }
+</string>
                                </property>
                                <property name="text">
                                 <string>Nominal :</string>
@@ -2138,6 +2184,11 @@ background: transparent; border: none;</string>
                                  <pointsize>11</pointsize>
                                  <bold>true</bold>
                                 </font>
+                               </property>
+                               <property name="styleSheet">
+                                <string notr="true">QLabel {
+    color: #042b62; }
+</string>
                                </property>
                                <property name="text">
                                 <string>Kembalian :</string>
@@ -2483,6 +2534,11 @@ QComboBox::drop-down {
                           <bold>true</bold>
                          </font>
                         </property>
+                        <property name="styleSheet">
+                         <string notr="true">QLabel {
+    color: #042b62; }
+</string>
+                        </property>
                         <property name="text">
                          <string>Aksi Transaksi</string>
                         </property>
@@ -2559,10 +2615,12 @@ QPushButton:hover {
 QPushButton:hover {
     background-color: #334155; /* Berubah jadi biru sedikit lebih terang saat disorot */
     border-left: 4px solid #3B82F6; /* Muncul garis biru neon di pinggir kiri */
+color: white;
 }
 QPushButton {
     text-align: center;
 	background-color:  #086288;
+color: white;
 }</string>
                         </property>
                         <property name="text">
@@ -2578,8 +2636,11 @@ QPushButton {
                           <height>32</height>
                          </size>
                         </property>
-                        <property name="flat">
+                        <property name="default">
                          <bool>true</bool>
+                        </property>
+                        <property name="flat">
+                         <bool>false</bool>
                         </property>
                        </widget>
                       </item>
@@ -2678,6 +2739,11 @@ QPushButton:hover {
                       <bold>true</bold>
                      </font>
                     </property>
+                    <property name="styleSheet">
+                     <string notr="true">QLabel {
+    color: #042b62; }
+</string>
+                    </property>
                     <property name="text">
                      <string>Total Barang : </string>
                     </property>
@@ -2690,6 +2756,11 @@ QPushButton:hover {
                       <pointsize>20</pointsize>
                       <bold>true</bold>
                      </font>
+                    </property>
+                    <property name="styleSheet">
+                     <string notr="true">QLabel {
+    color: white; }
+</string>
                     </property>
                     <property name="text">
                      <string>xx</string>
@@ -2720,6 +2791,11 @@ QPushButton:hover {
                       <pointsize>20</pointsize>
                       <bold>true</bold>
                      </font>
+                    </property>
+                    <property name="styleSheet">
+                     <string notr="true">QLabel {
+    color: #042b62; }
+</string>
                     </property>
                     <property name="text">
                      <string>Stok Krisis :</string>
@@ -2825,6 +2901,9 @@ border-radius : 5px;
 }</string>
                   </property>
                   <property name="text">
+                   <string/>
+                  </property>
+                  <property name="placeholderText">
                    <string>Cari Barang...</string>
                   </property>
                  </widget>
@@ -2956,11 +3035,13 @@ background-color : white;}</string>
 QPushButton:hover {
     background-color: #334155; /* Berubah jadi biru sedikit lebih terang saat disorot */
     border-left: 4px solid #3B82F6; /* Muncul garis biru neon di pinggir kiri */
+	color: white;
 }
 QPushButton {
     text-align: center;
 	background-color:  #086288;
 	padding: 5px;
+color: white;
 }</string>
                   </property>
                   <property name="text">
@@ -3057,6 +3138,9 @@ QPushButton {
                     <property name="cursor">
                      <cursorShape>PointingHandCursor</cursorShape>
                     </property>
+                    <property name="styleSheet">
+                     <string notr="true"/>
+                    </property>
                    </widget>
                   </item>
                   <item>
@@ -3089,6 +3173,9 @@ QPushButton {
                     <property name="cursor">
                      <cursorShape>PointingHandCursor</cursorShape>
                     </property>
+                    <property name="styleSheet">
+                     <string notr="true"/>
+                    </property>
                    </widget>
                   </item>
                   <item>
@@ -3103,9 +3190,13 @@ QPushButton {
                      <string notr="true">QLineEdit{
 background-color : #BCCCDC;
 border-radius : 5px;
+ color: #042b62;
 }</string>
                     </property>
                     <property name="text">
+                     <string/>
+                    </property>
+                    <property name="placeholderText">
                      <string>Cari No.Struk...</string>
                     </property>
                    </widget>
@@ -3125,6 +3216,7 @@ QPushButton {
     text-align: center;
 	background-color:  #086288;
 	padding: 5px;
+color: white;
 }</string>
                     </property>
                     <property name="text">
@@ -3156,13 +3248,15 @@ QPushButton {
                     <property name="styleSheet">
                      <string notr="true">/* Efek saat tombol disorot mouse (Hover) */
 QPushButton:hover {
-    background-color: #334155; /* Berubah jadi biru sedikit lebih terang saat disorot */
+    background-color: #107C41; /* Berubah jadi biru sedikit lebih terang saat disorot */
     border-left: 4px solid #3B82F6; /* Muncul garis biru neon di pinggir kiri */
+	color: white;
 }
 QPushButton {
     text-align: center;
 	background-color:  #086288;
 	padding: 5px;
+color: white;
 }</string>
                     </property>
                     <property name="text">
@@ -3196,11 +3290,13 @@ QPushButton {
 QPushButton:hover {
     background-color: #107C41; /* Berubah jadi biru sedikit lebih terang saat disorot */
     border-left: 4px solid #3B82F6; /* Muncul garis biru neon di pinggir kiri */
+	color: white;
 }
 QPushButton {
     text-align: center;
 	background-color:  #1D6F42;
 	padding: 5px;
+color: white;
 }</string>
                     </property>
                     <property name="text">
@@ -3575,6 +3671,9 @@ border-radius : 5px;
 }</string>
                     </property>
                     <property name="text">
+                     <string/>
+                    </property>
+                    <property name="placeholderText">
                      <string>Cari User...</string>
                     </property>
                    </widget>
@@ -3601,11 +3700,13 @@ border-radius : 5px;
 QPushButton:hover {
     background-color: #334155; /* Berubah jadi biru sedikit lebih terang saat disorot */
     border-left: 4px solid #3B82F6; /* Muncul garis biru neon di pinggir kiri */
+	color: white;
 }
 QPushButton {
     text-align: center;
 	background-color:  #086288;
 	padding: 5px;
+color: white;
 }</string>
                     </property>
                     <property name="text">
@@ -4045,7 +4146,7 @@ background-color : white;}</string>
 }</string>
                      </property>
                      <property name="readOnly">
-                      <bool>true</bool>
+                      <bool>false</bool>
                      </property>
                     </widget>
                    </item>
@@ -4080,7 +4181,7 @@ background-color : white;}</string>
 }</string>
                      </property>
                      <property name="readOnly">
-                      <bool>true</bool>
+                      <bool>false</bool>
                      </property>
                     </widget>
                    </item>
@@ -4115,7 +4216,7 @@ background-color : white;}</string>
 }</string>
                      </property>
                      <property name="readOnly">
-                      <bool>true</bool>
+                      <bool>false</bool>
                      </property>
                     </widget>
                    </item>
@@ -4338,7 +4439,6 @@ QPushButton:hover {
  </widget>
  <resources>
   <include location="resource/resource.qrc"/>
-  <include location="C:/Users/bianv/.designer/backup/resource/resource.qrc"/>
  </resources>
  <connections/>
 </ui>
